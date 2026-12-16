@@ -1,7 +1,7 @@
 header {
 
     width: 1216px;
-    height: 80px;
+    height: 70px;
     top: 87px;
     left: 32px;
     opacity: 1;
@@ -38,6 +38,7 @@ body {
     width: 92%;
     position: relative;
     left: 25px;
+    top: 10px;
 }
 
 .sec1i {
@@ -191,9 +192,7 @@ body {
     width: 514px;
     height: 152px;
     left: 32px;
-    angle: 0 deg;
     opacity: 1;
-
 }
 
 .h2sec2 {
@@ -204,7 +203,6 @@ body {
 .spans2 {
     width: 514px;
     height: 152px;
-    angle: 0 deg;
     opacity: 1;
     top: 913px;
     left: 32px;
@@ -243,7 +241,6 @@ body {
     height: 508px;
     angle: 0 deg;
     opacity: 1;
-
 }
 
 .bgimage {
@@ -270,13 +267,11 @@ body {
     left: 800px;
     top: -900px;
     transform: scale(1.6);
-
 }
 
 .spansec2 {
     width: 733px;
     height: 673px;
-
 }
 
 .spansec2 h2 {
@@ -369,7 +364,6 @@ body {
     align-items: center;
     width: 200px;
     margin-top: -15px;
-
 }
 
 .sec4 {
@@ -390,7 +384,6 @@ body {
     border-radius: 20px;
     transform: scale(1.3);
     left: 50px;
-
 }
 
 .divycht1 {
@@ -409,7 +402,6 @@ body {
     position: relative;
     left: 30px;
     top: 10px;
-
 }
 
 
@@ -539,7 +531,6 @@ body {
 .sec6 {
     position: relative;
     top: 1000px;
-
 }
 
 
@@ -723,18 +714,18 @@ body {
 }
 
 
-.gray {
+.gray1 {
     position: relative;
     color: #F6F5EF80;
     width: 320px;
     height: 110px;
     angle: 0 deg;
     opacity: 1;
- left: 31px;
- top: 10px;
+    left: 31px;
+    top: 10px;
 }
 
-.boy1 {
+.boy11 {
     position: relative;
     width: 384px;
     height: 282px;
@@ -749,7 +740,7 @@ body {
 }
 
 
-.girl {
+.girl1 {
     position: relative;
     width: 384px;
     height: 282px;
@@ -763,7 +754,7 @@ body {
     left: 540px;
 }
 
-.boy2 {
+.boy21 {
     position: relative;
     width: 384px;
     height: 282px;
@@ -781,6 +772,7 @@ body {
     position: relative;
     left: 200px;
     transform: scale(1.1);
+    top: -400px;
 }
 
 .iotzyv {
@@ -793,6 +785,7 @@ body {
     left: 152px;
     display: flex;
     top: 20px;
+
 }
 
 .ppotzyv {
@@ -805,4 +798,2158 @@ body {
     position: relative;
     left: 150px;
     top: 20px;
+}
+
+.sec7h1 {
+    position: relative;
+    width: 497px;
+    height: 114px;
+    angle: 0 deg;
+    opacity: 1;
+    transform: scale(1.2);
+    left: 100px;
+    top: 100px;
+    font-weight: 400;
+}
+
+.sec7p {
+    position: relative;
+    width: 273px;
+    height: 110px;
+    angle: 0 deg;
+    opacity: 1;
+    left: 1500px;
+    transform: scale(1.3);
+}
+
+.spangray {
+    color: #93ABAE;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.gray {
+    position: relative;
+    top: 20px;
+    color: #F6F5EF80;
+}
+
+.ayr {
+    position: relative;
+    color: white;
+    display: flex;
+    left: 1100px;
+    font-weight: 50;
+    gap: 50px;
+    transform: scale(1.4);
+    top: 20px;
+}
+
+.footer {
+    position: relative;
+    top: 700px;
+    height: 384px;
+}
+
+
+.footerlogo {
+    position: relative;
+    top: 70px;
+    transform: scale(1.1);
+    left: 50px;
+
+}
+
+.social {
+    position: relative;
+    left: 1500px;
+    color: whitesmoke;
+    font-weight: 500;
+}
+
+
+
+.divsocial {
+    position: relative;
+    left: 1500px;
+
+}
+
+.privacy {
+    position: relative;
+    display: flex;
+    color: #F6F5EF80;
+    gap: 30px;
+    top: 100px;
+    left: 730px;
+}
+
+
+button:hover {
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+button footer {
+    border: none;
+    background: none;
+}
+
+
+hr {
+    position: relative;
+    border: none;
+    width: 1790px;
+    height: 1px;
+    background: #F6F5EF33;
+    left: 25px;
+}
+
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #11131F;
+}
+
+
+
+header {
+
+    width: 1216px;
+    height: 70px;
+    top: 87px;
+    left: 32px;
+    opacity: 1;
+}
+
+.header {
+    display: flex;
+    gap: 30px;
+    position: relative;
+    top: -5px;
+    left: 1516px;
+
+}
+
+.headerp {
+    color: #F6F5EF;
+    font-family: "DM Sans", sans-serif;
+    margin: 0;
+}
+
+
+body {
+    background-color: #11131F;
+    font-family: "DM Sans", sans-serif;
+}
+
+.headerimg {
+    position: relative;
+    top: 15px;
+    left: 50px;
+}
+
+.headerline {
+    width: 92%;
+    position: relative;
+    left: 25px;
+    top: 10px;
+}
+
+.sec1i {
+    background: linear-gradient(90deg, #BEC7C2, #A1B5BA);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: "DM Sans", sans-serif;
+}
+
+.h1sec1 {
+    color: #F6F5EF;
+}
+
+.maskgroup {
+    position: relative;
+    left: 25px;
+}
+
+.m12 {
+    position: relative;
+    top: -150px;
+    left: 75px;
+    font-size: 50px;
+}
+
+.sec1p {
+    width: 100;
+    height: 15;
+    opacity: 1;
+    position: relative;
+    top: -235px;
+    left: 200px;
+}
+
+.ou {
+    position: relative;
+    top: -710px;
+    left: 60px;
+}
+
+.boy1 {
+    position: relative;
+    top: -520px;
+    right: 380px;
+}
+
+.boy2 {
+    position: relative;
+    top: -520px;
+    right: 350px;
+}
+
+.girl {
+    position: relative;
+    top: -520px;
+    right: 460px;
+
+}
+
+.yacht {
+    position: relative;
+    right: 820px;
+    top: -150px;
+}
+
+.starina {
+    position: relative;
+    top: -325px;
+    right: 250px;
+}
+
+.ts1 {
+    position: relative;
+    left: 900px;
+    width: 554px;
+    height: 198;
+    angle: 0 deg;
+    opacity: 1;
+    top: -750px;
+    font-size: 40px;
+}
+
+.psec1 {
+    width: 554px;
+    height: 198px;
+    angle: 0 deg;
+    opacity: 1;
+    color: white;
+    position: relative;
+    top: -795px;
+    left: 900px;
+}
+
+.gs {
+    background-color: #93ABAE;
+    border-radius: 60px;
+    border: none;
+    width: 150;
+    height: 48;
+    angle: 0 deg;
+    opacity: 1;
+    gap: 10px;
+    border-radius: 60px;
+    padding-top: 14px;
+    padding-right: 28px;
+    padding-bottom: 14px;
+    padding-left: 28px;
+    margin-left: 900px;
+    top: -830px;
+    font-family: "DM Sans", sans-serif;
+    color: white;
+}
+
+.divsec1 {
+    position: relative;
+    left: 200px;
+    top: 100px;
+    transform: scale(1.1);
+}
+
+.exp {
+    background-color: #11131F;
+    border-color: #F6F5EF;
+    width: 117;
+    height: 48;
+    angle: 0 deg;
+    opacity: 1;
+    gap: 10px;
+    border-width: 1px;
+    border-radius: 60px;
+    padding-top: 14px;
+    padding-right: 28px;
+    padding-bottom: 14px;
+    padding-left: 28px;
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    border-style: solid;
+    border-width: 2px;
+}
+
+.buttondiv {
+    position: relative;
+    top: -920px;
+}
+
+.spansec2 {
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    position: relative;
+    top: -500px;
+    width: 514px;
+    height: 152px;
+    left: 32px;
+    opacity: 1;
+}
+
+.h2sec2 {
+    color: #A1B5BA;
+
+}
+
+.spans2 {
+    width: 514px;
+    height: 152px;
+    opacity: 1;
+    top: 913px;
+    left: 32px;
+}
+
+.buttondiv2 button {
+    background-color: #11131F;
+    border-radius: 60px;
+    width: 50;
+    height: 36px;
+    gap: 10px;
+    border-width: 1px;
+    padding-top: 14px;
+    padding-right: 16px;
+    padding-bottom: 14px;
+    padding-left: 16px;
+    border-color: #F6F5EF;
+}
+
+.bimg {
+    position: relative;
+    top: -4px;
+    width: 50px;
+    height: 36px;
+    background-color: #11131F;
+    border: white;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 20px;
+    transform: scale(1.2);
+}
+
+.divgallery1 {
+    position: relative;
+    width: 354px;
+    height: 508px;
+    angle: 0 deg;
+    opacity: 1;
+}
+
+.bgimage {
+    position: absolute;
+    width: 1950px;
+    top: 2400px;
+    opacity: 0.3;
+}
+
+.sec2 {
+    position: relative;
+    z-index: 6;
+}
+
+.bigycht {
+    width: 533.0000000000008px;
+    height: 473.000000000004px;
+    top: 1219px;
+    left: 372px;
+    angle: -0 deg;
+    opacity: 1;
+    border-radius: 24px;
+    position: relative;
+    left: 800px;
+    top: -900px;
+    transform: scale(1.6);
+}
+
+.spansec2 {
+    width: 733px;
+    height: 673px;
+}
+
+.spansec2 h2 {
+    width: 100%;
+    margin: 0;
+    font-family: DM Sans;
+    font-weight: 500;
+    font-style: Italic;
+    font-size: 32px;
+    leading-trim: NONE;
+    line-height: 120%;
+    letter-spacing: -4.5%;
+    font-size: 45px;
+}
+
+.spans2 {
+    position: relative;
+    color: white;
+    top: -1213px;
+    left: 1400px;
+    opacity: 1;
+    width: 450px;
+    display: flex;
+    gap: 20px;
+}
+
+.spans2 p {
+    width: 400px;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.midycht {
+    position: relative;
+    top: -750px;
+    right: 360px;
+    transform: scale(1.59);
+}
+
+.smlycht {
+    position: relative;
+    z-index: 3;
+    transform: scale(1.4);
+    right: 165px;
+    top: -410px;
+}
+
+.h1sec2 {
+    position: relative;
+    z-index: 7;
+    color: #F6F5EF;
+    width: 1082px;
+    height: 530px;
+    font-size: 100px;
+    top: 600px;
+    font-family: "DM Sans", sans-serif;
+    left: 450px;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 125px;
+    line-height: 110.00000000000001%;
+    letter-spacing: -4.5%;
+}
+
+.divsec1 {
+    position: relative;
+}
+
+.sec3 {
+    margin-top: -500px;
+}
+
+.ell1 {
+    position: absolute;
+    z-index: 9999;
+    top: 2300px;
+    right: 600px;
+}
+
+.ell2 {
+    position: absolute;
+    z-index: 7;
+    top: 2400px;
+    right: 400px;
+}
+
+.sdg1 div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 200px;
+    margin-top: -15px;
+}
+
+.sec4 {
+    margin-top: 165px;
+    height: 900px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+
+.divgallery1 {
+    position: relative;
+    z-index: 5;
+    width: 354px;
+    height: 558px;
+    background-color: #1F212D;
+    border-radius: 20px;
+    transform: scale(1.3);
+    left: 50px;
+}
+
+.divycht1 {
+    position: relative;
+    left: 17px;
+    top: 15px;
+}
+
+.sdg1 {
+    display: flex;
+    color: #F6F5EF;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    gap: 1px;
+    flex-direction: column;
+    position: relative;
+    left: 30px;
+    top: 10px;
+}
+
+
+.ychtrental {
+    position: relative;
+    background-color: #11131F;
+    width: 130px;
+    height: 53px;
+    gap: 10px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 30px;
+    border-width: 1px;
+    color: white;
+    border: white;
+    right: 650px;
+    border-style: solid;
+    border-width: 2px;
+}
+
+.bimg2 {
+    position: relative;
+    width: 50px;
+    height: 36px;
+    background-color: #11131F;
+    border: white;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 20px;
+    transform: scale(1.2);
+}
+
+.diving {
+    position: relative;
+    transform: scale(1.3);
+    left: 150px;
+}
+
+.sec5 {
+    position: relative;
+    top: 250px;
+}
+
+.fishing {
+    position: relative;
+    left: 450px;
+    transform: scale(1.3);
+    top: 35px;
+}
+
+.sunbathing {
+    position: relative;
+    top: 550px;
+    transform: scale(1.2);
+    right: 650px;
+}
+
+.bdiving {
+    position: relative;
+    width: 136px;
+    height: 58px;
+    left: -632px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 60px;
+    padding-top: 14px;
+    padding-right: 28px;
+    padding-bottom: 14px;
+    padding-left: 28px;
+    gap: 10px;
+    border: none;
+    top: 50px;
+}
+
+.bdiving p {
+    position: relative;
+    top: -16px;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 900;
+    font-size: 18px;
+}
+
+.bfishing {
+    position: relative;
+    width: 113px;
+    height: 48px;
+    top: 70px;
+    left: -12px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 60px;
+    padding-top: 14px;
+    padding-right: 28px;
+    padding-bottom: 14px;
+    padding-left: 28px;
+    gap: 10px;
+    border: none;
+}
+
+.bfishing p {
+    position: relative;
+    top: -17px;
+    font-weight: 650;
+    font-size: 18px;
+}
+
+.bsunbathing {
+    position: relative;
+    width: 148px;
+    height: 48px;
+    top: 512px;
+    left: 752px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 60px;
+    padding-top: 14px;
+    padding-right: 28px;
+    padding-bottom: 14px;
+    padding-left: 28px;
+    gap: 10px;
+    border: none;
+    font-weight: 650;
+    font-size: 18px;
+}
+
+
+.sec6 {
+    position: relative;
+    top: 1000px;
+}
+
+
+.contact-form {
+    width: 390px;
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #aaa;
+
+    color: white;
+    outline: none;
+
+    font-size: 15px;
+    padding: 0 0 12px;
+}
+
+.form-group input {
+    height: 25px;
+}
+
+.form-group textarea {
+    height: 55px;
+    resize: none;
+}
+
+.bsend {
+    position: relative;
+    width: 132px;
+    height: 48px;
+    gap: 16px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 60px;
+    border-width: 1px;
+    padding-top: 14px;
+    padding-right: 28px;
+    padding-bottom: 14px;
+    padding-left: 28px;
+    background: none;
+    color: white;
+    border: white;
+    border-style: solid;
+    border-width: 1px;
+    font-weight: 520;
+    font-size: 18px;
+    top: 50px;
+}
+
+.bsend p {
+    position: relative;
+    top: -17px;
+    left: -10px;
+}
+
+.bsend img {
+    position: relative;
+    top: -57px;
+    left: 30px;
+}
+
+.divform {
+    position: relative;
+    left: 1200px;
+    transform: scale(1.1);
+    top: -200px;
+}
+
+.h1sec6 {
+    position: relative;
+    width: 282px;
+    height: 132px;
+    angle: 0 deg;
+    opacity: 1;
+    color: white;
+    font-family: DM Sans;
+    font-weight: 500;
+    font-size: 60px;
+    leading-trim: NONE;
+    line-height: 110.00000000000001%;
+    letter-spacing: -4.5%;
+    left: 300px;
+    top: 75px;
+}
+
+.yachtfo {
+    position: relative;
+    left: 300px;
+    top: 100px;
+}
+
+.modalp {
+    width: 442px;
+    height: 88px;
+    angle: 0 deg;
+    opacity: 1;
+    color: white;
+}
+
+.modalh1 {
+    width: 282;
+    height: 38;
+    angle: 0 deg;
+    opacity: 1;
+    color: white;
+
+}
+
+.modal {
+    position: fixed;
+    width: 570px;
+    height: 522px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 40px;
+    top: 23%;
+    left: 600px;
+    background-color: #1F212D;
+    display: none;
+}
+
+.modalelipse {
+    position: absolute;
+    width: 575px;
+    height: 604px;
+    top: -110px;
+    left: 11px;
+    angle: 0 deg;
+    opacity: 1;
+    z-index: 2;
+}
+
+.modalspan {
+    position: relative;
+    top: 90px;
+    right: -50px;
+}
+
+.modalyacht {
+    position: relative;
+    top: 50px;
+    left: 70px;
+    z-index: 3;
+}
+
+.hrest {
+    position: relative;
+    background: none;
+    border: none;
+    top: -390px;
+    width: 24;
+    height: 24px;
+    left: 514px;
+    angle: 0 deg;
+    opacity: 1;
+    z-index: 9999;
+}
+
+
+.sec7 {
+    position: relative;
+    top: 1000px;
+    color: white;
+}
+
+
+.gray1 {
+    position: relative;
+    color: #F6F5EF80;
+    width: 320px;
+    height: 110px;
+    angle: 0 deg;
+    opacity: 1;
+    left: 31px;
+    top: 10px;
+}
+
+.boy11 {
+    position: relative;
+    width: 384px;
+    height: 282px;
+    gap: 8px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 24px;
+    padding: 32px;
+    background-color: #1F212D;
+    left: 30px;
+    top: 500px;
+}
+
+
+.girl1 {
+    position: relative;
+    width: 384px;
+    height: 282px;
+    gap: 8px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 24px;
+    padding: 32px;
+    background-color: #1F212D;
+    top: 155px;
+    left: 540px;
+}
+
+.boy21 {
+    position: relative;
+    width: 384px;
+    height: 282px;
+    gap: 8px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 24px;
+    padding: 32px;
+    background-color: #1F212D;
+    left: 1050px;
+    top: -190px;
+}
+
+.otzyv {
+    position: relative;
+    left: 200px;
+    transform: scale(1.1);
+    top: -400px;
+}
+
+.iotzyv {
+    position: relative;
+    left: 162px;
+}
+
+.potzyv {
+    position: relative;
+    left: 152px;
+    display: flex;
+    top: 20px;
+
+}
+
+.ppotzyv {
+    position: relative;
+    left: 120px;
+    top: 20px;
+}
+
+.pppotzyv {
+    position: relative;
+    left: 150px;
+    top: 20px;
+}
+
+.sec7h1 {
+    position: relative;
+    width: 497px;
+    height: 114px;
+    angle: 0 deg;
+    opacity: 1;
+    transform: scale(1.2);
+    left: 100px;
+    top: 100px;
+    font-weight: 400;
+}
+
+.sec7p {
+    position: relative;
+    width: 273px;
+    height: 110px;
+    angle: 0 deg;
+    opacity: 1;
+    left: 1500px;
+    transform: scale(1.3);
+}
+
+.spangray {
+    color: #93ABAE;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.gray {
+    position: relative;
+    top: 20px;
+    color: #F6F5EF80;
+}
+
+.ayr {
+    position: relative;
+    color: white;
+    display: flex;
+    left: 1100px;
+    font-weight: 50;
+    gap: 50px;
+    transform: scale(1.4);
+    top: 20px;
+}
+
+.footer {
+    position: relative;
+    top: 700px;
+    height: 384px;
+}
+
+
+.footerlogo {
+    position: relative;
+    top: 70px;
+    transform: scale(1.1);
+    left: 50px;
+
+}
+
+.social {
+    position: relative;
+    left: 1500px;
+    color: whitesmoke;
+    font-weight: 500;
+}
+
+
+
+.divsocial {
+    position: relative;
+    left: 1500px;
+
+}
+
+.privacy {
+    position: relative;
+    display: flex;
+    color: #F6F5EF80;
+    gap: 30px;
+    top: 100px;
+    left: 730px;
+}
+
+
+button:hover {
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+button footer {
+    border: none;
+    background: none;
+}
+
+
+hr {
+    position: relative;
+    border: none;
+    width: 1790px;
+    height: 1px;
+    background: #F6F5EF33;
+    left: 25px;
+}
+
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #11131F;
+}
+
+
+
+/* ===========================
+   АДАПТИВ ДЛЯ МОБИЛЬНЫХ УСТРОЙСТВ
+   Добавлено в конец CSS, чтобы не менять исходный десктопный дизайн.
+   =========================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: clip;
+}
+
+img {
+    max-width: 100%;
+}
+
+@media (max-width: 768px) {
+    body {
+        width: 100%;
+        margin: 0;
+        overflow-x: clip;
+    }
+
+    header {
+        width: 100%;
+        height: auto;
+        min-height: 64px;
+        padding: 10px 16px;
+    }
+
+    .header {
+        left: auto;
+        top: auto;
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 14px;
+        padding-top: 8px;
+    }
+
+    .headerimg {
+        position: static;
+        display: block;
+        max-width: 130px;
+        height: auto;
+        margin: 0 auto 8px;
+    }
+
+    .headerline,
+    hr {
+        width: calc(100% - 32px);
+        left: auto;
+        margin: 10px 16px;
+    }
+
+    .divsec1 {
+        left: auto;
+        top: auto;
+        transform: none;
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    .maskgroup,
+    .m12,
+    .sec1p,
+    .ou,
+    .boy1,
+    .boy2,
+    .girl,
+    .yacht,
+    .starina,
+    .ts1,
+    .psec1,
+    .buttondiv,
+    .spansec2,
+    .spans2,
+    .bigycht,
+    .midycht,
+    .smlycht,
+    .h1sec2,
+    .ell1,
+    .ell2,
+    .diving,
+    .fishing,
+    .sunbathing,
+    .bdiving,
+    .bfishing,
+    .bsunbathing,
+    .divform,
+    .h1sec6,
+    .yachtfo,
+    .modalspan,
+    .modalyacht,
+    .hrest,
+    .gray1,
+    .boy11,
+    .girl1,
+    .boy21,
+    .otzyv,
+    .iotzyv,
+    .potzyv,
+    .ppotzyv,
+    .pppotzyv,
+    .sec7h1,
+    .sec7p,
+    .ayr,
+    .footerlogo,
+    .social,
+    .divsocial,
+    .privacy {
+        left: auto;
+        right: auto;
+    }
+
+    .maskgroup,
+    .ou,
+    .boy1,
+    .boy2,
+    .girl,
+    .yacht,
+    .starina,
+    .ts1,
+    .psec1,
+    .buttondiv,
+    .spansec2,
+    .spans2,
+    .bigycht,
+    .midycht,
+    .smlycht,
+    .h1sec2,
+    .diving,
+    .fishing,
+    .sunbathing,
+    .bdiving,
+    .bfishing,
+    .bsunbathing,
+    .divform,
+    .h1sec6,
+    .yachtfo,
+    .modalspan,
+    .modalyacht,
+    .gray1,
+    .boy11,
+    .girl1,
+    .boy21,
+    .otzyv,
+    .iotzyv,
+    .potzyv,
+    .ppotzyv,
+    .pppotzyv,
+    .sec7h1,
+    .sec7p,
+    .ayr,
+    .footerlogo,
+    .social,
+    .divsocial,
+    .privacy {
+        position: relative;
+        top: auto;
+        bottom: auto;
+        transform: none;
+        max-width: 100%;
+    }
+
+    .sec1i,
+    .h1sec1,
+    .m12,
+    .ts1,
+    .h1sec2,
+    .sec7h1 {
+        font-size: clamp(28px, 7vw, 48px);
+        line-height: 1.12;
+    }
+
+    .sec1p,
+    .psec1,
+    .spansec2,
+    .spans2,
+    .spans2 p,
+    .gray1,
+    .sec7p,
+    .modalp {
+        width: 100%;
+        height: auto;
+    }
+
+    .m12,
+    .ts1,
+    .psec1,
+    .sec1p,
+    .buttondiv,
+    .spansec2,
+    .spans2 {
+        margin: 16px 0;
+    }
+
+    .gs,
+    .exp,
+    .ychtrental,
+    .bsend {
+        margin: 12px 0;
+        top: auto;
+        left: auto;
+        right: auto;
+        max-width: 100%;
+    }
+
+    .sec2,
+    .sec3,
+    .sec5,
+    .sec6,
+    .sec7,
+    .footer {
+        top: auto;
+        margin-top: 48px;
+        height: auto;
+    }
+
+    .h1sec2 {
+        width: 100%;
+        height: auto;
+        padding: 0 20px;
+        margin: 24px 0;
+    }
+
+    .spansec2 {
+        padding: 0 20px;
+    }
+
+    .spansec2 h2 {
+        font-size: clamp(28px, 7vw, 42px);
+        line-height: 1.15;
+    }
+
+    .spans2 {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 0 20px;
+    }
+
+    .spans2 p {
+        font-size: 16px;
+    }
+
+    .bgimage {
+        width: 100%;
+        max-width: none;
+        top: auto;
+    }
+
+    .bigycht,
+    .midycht,
+    .smlycht,
+    .boy1,
+    .boy2,
+    .girl,
+    .yacht,
+    .starina,
+    .fishing,
+    .sunbathing,
+    .diving {
+        display: block;
+        width: 100%;
+        height: auto;
+        transform: none;
+        margin: 18px auto;
+    }
+
+    .sec4 {
+        height: auto;
+        margin: 48px 16px;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .divgallery1 {
+        left: auto;
+        width: 100%;
+        max-width: 354px;
+        height: auto;
+        min-height: 420px;
+        transform: none;
+        margin: 0 auto;
+    }
+
+    .divycht1 {
+        left: auto;
+        top: auto;
+        padding: 16px;
+    }
+
+    .sdg1 {
+        left: auto;
+        top: auto;
+        padding: 0 16px 16px;
+    }
+
+    .sec5 {
+        padding: 0 16px;
+    }
+
+    .sec6 {
+        padding: 0 20px;
+    }
+
+    .divform {
+        width: 100%;
+        margin: 24px 0;
+    }
+
+    .contact-form {
+        width: 100%;
+        max-width: 390px;
+        margin: 0 auto;
+    }
+
+    .h1sec6 {
+        width: 100%;
+        height: auto;
+        font-size: clamp(36px, 10vw, 54px);
+        margin: 0 0 24px;
+    }
+
+    .sec7 {
+        padding: 0 16px;
+    }
+
+    .boy11,
+    .girl1,
+    .boy21 {
+        display: block;
+        width: 100%;
+        height: auto;
+        min-height: 220px;
+        padding: 24px;
+        margin: 16px 0;
+    }
+
+    .otzyv {
+        margin: 20px 0;
+    }
+
+    .potzyv,
+    .ppotzyv,
+    .pppotzyv,
+    .iotzyv {
+        display: flex;
+        justify-content: center;
+        margin: 12px 0;
+    }
+
+    .ayr {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .footer {
+        padding: 32px 20px;
+    }
+
+    .footerlogo,
+    .social,
+    .divsocial,
+    .privacy {
+        display: flex;
+        justify-content: center;
+        margin: 16px auto;
+        text-align: center;
+    }
+
+    .privacy {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .modal {
+        width: calc(100% - 32px);
+        max-width: 570px;
+        height: auto;
+        min-height: 420px;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        padding: 24px;
+        border-radius: 24px;
+    }
+
+    .modalelipse {
+        width: 100%;
+        height: auto;
+        left: 0;
+        top: 0;
+    }
+
+    .modalspan {
+        display: block;
+        margin: 24px 0;
+    }
+
+    .modalyacht {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .hrest {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        left: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .headerp {
+        font-size: 14px;
+    }
+
+    .divsec1,
+    .sec6,
+    .sec7,
+    .footer {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .sec1i,
+    .h1sec1,
+    .m12,
+    .ts1,
+    .h1sec2,
+    .sec7h1 {
+        font-size: clamp(26px, 8vw, 36px);
+    }
+
+    .gs,
+    .exp,
+    .ychtrental,
+    .bsend {
+        width: auto;
+        min-height: 44px;
+        padding: 12px 20px;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .modal {
+        width: calc(100% - 24px);
+        padding: 18px;
+    }
+}
+
+/* === Final responsive overrides (based on the supplied HTML) === */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    max-width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    header {
+        width: 100%;
+        height: auto;
+        min-height: 66px;
+        top: 0;
+        left: 0;
+        padding: 10px 18px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+    }
+
+    .headerimg {
+        position: static;
+        width: 135px;
+        max-width: 40%;
+        height: auto;
+    }
+
+    .header {
+        position: static;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+        gap: 12px;
+        left: auto;
+        top: auto;
+        font-size: 12px;
+    }
+
+    .headerp {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    header hr,
+    header > hr {
+        position: absolute;
+        width: calc(100% - 36px);
+        left: 18px;
+        bottom: 0;
+        margin: 0;
+    }
+
+    main {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .sec1,
+    .sec2,
+    .sec3,
+    .sec4,
+    .sec5,
+    .sec6,
+    .sec7,
+    .footer {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        top: auto;
+        left: auto;
+        right: auto;
+        margin: 0;
+        padding: 36px 20px;
+        transform: none;
+    }
+
+    .sec1 {
+        padding-top: 100px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .divsec1 {
+        display: none;
+    }
+
+    .ts1 {
+        position: static;
+        display: block;
+        width: 100%;
+        margin: 0;
+        transform: none;
+    }
+
+    .h1sec1 {
+        position: static;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        font-size: clamp(34px, 8vw, 54px);
+        line-height: 1.08;
+        overflow-wrap: anywhere;
+    }
+
+    .psec1 {
+        position: static;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        font-size: 16px;
+        line-height: 1.65;
+    }
+
+    .buttondiv {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 0;
+    }
+
+    .gs,
+    .exp {
+        position: static;
+        width: auto;
+        min-width: 112px;
+        height: auto;
+        min-height: 46px;
+        margin: 0;
+        padding: 12px 22px;
+        font-size: 15px;
+    }
+
+    .sec2 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .spansec2,
+    .spans2 {
+        position: static;
+        width: 100%;
+        height: auto;
+        top: auto;
+        left: auto;
+        margin: 0;
+        padding: 0;
+    }
+
+    .spansec2 h2 {
+        margin: 0;
+        font-size: clamp(26px, 6vw, 38px);
+        line-height: 1.2;
+    }
+
+    .spans2 {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .spans2 p {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    .sec3 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        margin-top: 0;
+    }
+
+    .h1sec2 {
+        position: static;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        font-size: clamp(28px, 7vw, 42px);
+        line-height: 1.15;
+        text-align: center;
+    }
+
+    .bigycht,
+    .midycht,
+    .smlycht {
+        position: static;
+        display: block;
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        margin: 0 auto;
+        transform: none;
+    }
+
+    .ychtrental {
+        position: static;
+        right: auto;
+        margin: 0 auto;
+        width: auto;
+        min-height: 46px;
+        padding: 10px 22px;
+    }
+
+    .ell1,
+    .ell2,
+    .bgimage {
+        display: none;
+    }
+
+    .sec4 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        margin-top: 0;
+    }
+
+    .divgallery1 {
+        position: static;
+        width: 100%;
+        max-width: 354px;
+        height: auto;
+        min-height: 0;
+        margin: 0 auto;
+        padding: 12px 12px 20px;
+        transform: none;
+        left: auto;
+        border-radius: 20px;
+        font-size: 16px;
+    }
+
+    .divycht1 {
+        position: static;
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 0 auto 12px;
+    }
+
+    .sdg1 {
+        position: static;
+        display: flex;
+        width: 100%;
+        gap: 7px;
+        padding: 0 4px;
+        font-size: 14px;
+    }
+
+    .sdg1 h2,
+    .sdg1 p {
+        margin: 4px 0;
+    }
+
+    .sdg1 div {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        width: 100%;
+        margin: 0;
+    }
+
+    .sdg1 div p,
+    .sdg1 div b {
+        font-size: 12px;
+    }
+
+    .bimg,
+    .bimg2 {
+        position: static;
+        transform: none;
+        flex: 0 0 auto;
+    }
+
+    .sec5 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        top: auto;
+    }
+
+    .diving,
+    .fishing,
+    .sunbathing {
+        position: static;
+        display: block;
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        margin: 0 auto;
+        transform: none;
+    }
+
+    .bdiving,
+    .bfishing,
+    .bsunbathing {
+        position: static;
+        width: auto;
+        height: auto;
+        min-height: 44px;
+        margin: -4px 0 16px;
+        padding: 10px 22px;
+        transform: none;
+    }
+
+    .sec6 {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+
+    .h1sec6 {
+        position: static;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        font-size: clamp(38px, 9vw, 54px);
+        line-height: 1.1;
+    }
+
+    .yachtfo {
+        position: static;
+        display: block;
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .divform {
+        position: static;
+        width: 100%;
+        margin: 0;
+        transform: none;
+    }
+
+    .contact-form {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font: inherit;
+        width: 100%;
+    }
+
+    .bsend {
+        position: static;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        width: auto;
+        min-width: 120px;
+        height: auto;
+        min-height: 46px;
+        padding: 10px 20px;
+        margin-top: 20px;
+    }
+
+    .bsend p,
+    .bsend img {
+        position: static;
+        margin: 0;
+    }
+
+    .modal {
+        position: fixed;
+        z-index: 2000;
+        top: 50%;
+        left: 50%;
+        width: calc(100% - 32px);
+        max-width: 570px;
+        height: auto;
+        min-height: 0;
+        max-height: calc(100dvh - 32px);
+        overflow: auto;
+        padding: 24px;
+        transform: translate(-50%, -50%);
+        border-radius: 24px;
+    }
+
+    .modalelipse {
+        display: none;
+    }
+
+    .modalyacht {
+        position: static;
+        display: block;
+        width: 100%;
+        max-width: 280px;
+        margin: 12px auto;
+    }
+
+    .modalspan {
+        position: static;
+        display: block;
+        margin: 16px 0 0;
+    }
+
+    .modalh1,
+    .modalp {
+        width: 100%;
+        height: auto;
+    }
+
+    .hrest {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        left: auto;
+        width: 24px;
+        height: 24px;
+    }
+
+    .sec7 {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .sec7h1,
+    .sec7p {
+        position: static;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        transform: none;
+    }
+
+    .sec7h1 {
+        font-size: clamp(28px, 7vw, 42px);
+        line-height: 1.2;
+    }
+
+    .sec7p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .otzyv {
+        position: static;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        width: 100%;
+        margin: 0;
+        transform: none;
+    }
+
+    .boy11,
+    .girl1,
+    .boy21 {
+        position: static;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        margin: 0;
+        padding: 24px;
+        border-radius: 20px;
+    }
+
+    .iotzyv {
+        position: static;
+        display: block;
+        width: 64px;
+        height: 64px;
+        object-fit: cover;
+        margin: 0 auto 12px;
+    }
+
+    .potzyv,
+    .ppotzyv,
+    .pppotzyv {
+        position: static;
+        display: block;
+        margin: 8px 0;
+        text-align: center;
+    }
+
+    .gray1,
+    .gray {
+        position: static;
+        width: 100%;
+        height: auto;
+        margin: 12px 0 0;
+        line-height: 1.6;
+    }
+
+    .footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        padding-bottom: 28px;
+    }
+
+    .headerline {
+        position: static;
+        display: block;
+        width: 100%;
+        margin: 0;
+    }
+
+    .footerlogo {
+        position: static;
+        width: 150px;
+        height: auto;
+        margin: 0;
+        transform: none;
+    }
+
+    .ayr {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+        margin: 0;
+        transform: none;
+    }
+
+    .ayr h5 {
+        margin: 0;
+    }
+
+    .social,
+    .divsocial,
+    .privacy {
+        position: static;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin: 0;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .sec1,
+    .sec2,
+    .sec3,
+    .sec4,
+    .sec5,
+    .sec6,
+    .sec7,
+    .footer {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .headerimg {
+        width: 112px;
+    }
+
+    .header {
+        gap: 8px;
+    }
+
+    .headerp {
+        font-size: 10px;
+    }
+
+    .h1sec1 br {
+        display: none;
+    }
+
+    .buttondiv {
+        width: 100%;
+    }
+
+    .gs,
+    .exp {
+        flex: 1 1 auto;
+    }
+
+    .divgallery1 {
+        max-width: 100%;
+    }
+
+    .sdg1 div p,
+    .sdg1 div b {
+        font-size: 11px;
+    }
+
+    .modal {
+        padding: 20px;
+    }
 }
